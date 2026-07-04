@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ── SEO Meta ─────────────────────────────────────────── -->
+  <title>Ahmad Yoga Ferdiansyah — Full Stack & Mobile Developer</title>
+  <meta name="description"    content="Portfolio of Ahmad Yoga Ferdiansyah — Full Stack & Mobile Developer specializing in Flutter and Laravel." />
+  <meta name="keywords"       content="Ahmad Yoga Ferdiansyah, Flutter Developer, Laravel Developer, Full Stack, Mobile Developer, Software Engineer, Surabaya, UNESA, portfolio" />
+  <meta name="author"         content="Ahmad Yoga Ferdiansyah" />
+  <meta name="robots"         content="index, follow" />
+  <link rel="canonical"       href="https://yoga-ferdiansyah14.github.io" />
+
+  <!-- ── Open Graph ───────────────────────────────────────── -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://yoga-ferdiansyah14.github.io" />
+  <meta property="og:title"       content="Ahmad Yoga Ferdiansyah — Full Stack & Mobile Developer" />
+  <meta property="og:description" content="Portfolio of Ahmad Yoga Ferdiansyah — Full Stack & Mobile Developer specializing in Flutter and Laravel." />
+  <meta property="og:image"       content="assets/img/og-image.jpg" />
+
+  <!-- ── Twitter Card ─────────────────────────────────────── -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Ahmad Yoga Ferdiansyah — Portfolio" />
+  <meta name="twitter:description" content="Full Stack & Mobile Developer | Flutter | Laravel | UNESA" />
+  <meta name="twitter:image"       content="assets/img/og-image.jpg" />
+
+  <!-- ── Favicon ──────────────────────────────────────────── -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%238b5cf6'/><stop offset='100%25' stop-color='%23ec4899'/></linearGradient></defs><rect width='100' height='100' rx='20' fill='url(%23g)'/><text y='.9em' font-size='70' x='15' font-family='Arial Black'>Y</text></svg>" />
+
+  <!-- ── Fonts & Icons ─────────────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"  href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- ── Stylesheet ───────────────────────────────────────── -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  LOADING SCREEN                                        -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <div id="loading-screen" aria-hidden="true">
+    <div class="loader-logo">Yoga</div>
+    <div class="loader-bar">
+      <div class="loader-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  CUSTOM CURSOR                                         -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <div class="cursor-dot"  id="cursor-dot"  aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  SCROLL PROGRESS                                       -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  STARS BACKGROUND                                      -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <div class="stars-bg" id="stars-bg" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  NAVBAR                                                -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#home" class="nav-logo" id="nav-logo">YF</a>
+
+        <div class="nav-links" id="nav-links" role="list"></div>
+
+        <div class="nav-actions">
+          <button class="btn-theme" id="btn-theme" aria-label="Toggle dark/light mode">
+            <i class="fas fa-sun"></i>
+          </button>
+          <a href="#" class="btn btn-primary" id="nav-cv-btn"
+             download aria-label="Download CV"
+             style="padding:10px 20px; font-size:0.85rem;">
+            <i class="fas fa-download"></i> CV
+          </a>
+          <button class="btn-hamburger" id="btn-hamburger" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="nav-mobile" class="nav-mobile" role="dialog" aria-label="Mobile menu">
+    <button id="btn-hamburger-close" aria-label="Close menu"
+      style="position:absolute;top:24px;right:24px;background:none;border:none;color:var(--text-primary);font-size:1.5rem;cursor:pointer;">
+      <i class="fas fa-times"></i>
+    </button>
+    <div id="nav-mobile-links" style="display:flex;flex-direction:column;align-items:center;gap:1.5rem;"></div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  HERO                                                  -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="home" aria-label="Hero section">
+    <!-- Ambient glows -->
+    <div class="hero-glow-1" aria-hidden="true"></div>
+    <div class="hero-glow-2" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero-inner">
+
+        <!-- Left: Text -->
+        <div class="hero-content">
+          <div class="hero-badge" aria-label="Status">
+            <span class="dot" aria-hidden="true"></span>
+            Available for Internship
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="grad-text" id="hero-name">Ahmad Yoga Ferdiansyah</span>
+          </h1>
+
+          <span class="hero-role">
+            <span id="typing-text" class="typing-text" aria-live="polite"></span>
+            <span class="cursor-blink" aria-hidden="true"></span>
+          </span>
+
+          <p class="hero-desc" id="hero-desc"></p>
+
+          <div class="hero-btns">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-rocket"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fas fa-paper-plane"></i> Let's Talk
+            </a>
+            <a href="#" class="btn btn-outline" id="hero-cv-btn" download>
+              <i class="fas fa-download"></i> Download CV
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Photo -->
+        <div class="hero-visual">
+          <div class="hero-photo-wrap">
+            <div class="hero-photo-ring"  aria-hidden="true"></div>
+            <div class="hero-photo-ring-2" aria-hidden="true"></div>
+            <div id="hero-photo"></div>
+
+            <!-- Floating Badges -->
+            <div class="hero-floating-badge badge-flutter" aria-hidden="true">
+              <i class="fas fa-mobile-alt"></i>
+              <div>
+                <div class="hero-floating-badge-text">Flutter</div>
+                <div class="hero-floating-badge-sub">Mobile Dev</div>
+              </div>
+            </div>
+
+            <div class="hero-floating-badge badge-laravel" aria-hidden="true">
+              <i class="fas fa-server"></i>
+              <div>
+                <div class="hero-floating-badge-text">Laravel</div>
+                <div class="hero-floating-badge-sub">Backend</div>
+              </div>
+            </div>
+
+            <div class="hero-floating-badge badge-gpa" aria-hidden="true">
+              <i class="fas fa-star"></i>
+              <div>
+                <div class="hero-floating-badge-text">3.89 GPA</div>
+                <div class="hero-floating-badge-sub">UNESA</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  ABOUT                                                 -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="about" aria-label="About me">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Left: Text + Stats -->
+        <div class="reveal-left">
+          <span class="section-label"><i class="fas fa-user"></i> About Me</span>
+          <h2 class="section-title">Passionate Developer,<br><span class="grad-text">Problem Solver.</span></h2>
+          <p class="section-sub">
+            Saya adalah mahasiswa D-4 Manajemen Informatika UNESA dengan IPK 3.89 yang bersemangat dalam
+            membangun solusi digital — dari aplikasi mobile Flutter hingga web backend Laravel —
+            diperkuat dengan integrasi AI API modern.
+          </p>
+
+          <div class="about-stats" id="about-stats"></div>
+
+          <div style="margin-top:2rem; display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-folder-open"></i> See My Work
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fas fa-envelope"></i> Get In Touch
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Info Cards -->
+        <div class="about-info" id="about-info"></div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  SKILLS                                                -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="skills" aria-label="Skills">
+    <div class="container">
+      <div style="text-align:center; margin-bottom:0.5rem;" class="reveal">
+        <span class="section-label"><i class="fas fa-code"></i> Tech Stack</span>
+        <h2 class="section-title">Skills & <span class="grad-text">Technologies</span></h2>
+        <p class="section-sub" style="margin:0 auto;">
+          Teknologi yang saya gunakan untuk membangun produk digital yang scalable dan bertenaga AI.
+        </p>
+      </div>
+      <div class="skills-grid" id="skills-grid"></div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  PROJECTS                                              -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="projects" aria-label="Projects">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label"><i class="fas fa-folder-open"></i> Portfolio</span>
+        <h2 class="section-title">Featured <span class="grad-text">Projects</span></h2>
+        <p class="section-sub">
+          Proyek-proyek pilihan yang mencerminkan kemampuan teknis dan kreativitas saya.
+        </p>
+      </div>
+
+      <div class="projects-filter reveal" style="margin-top:2rem;">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  EXPERIENCE                                            -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="experience" aria-label="Experience">
+    <div class="container">
+      <div class="reveal" style="text-align:center; margin-bottom:0.5rem;">
+        <span class="section-label"><i class="fas fa-briefcase"></i> Experience</span>
+        <h2 class="section-title">Journey & <span class="grad-text">Activities</span></h2>
+        <p class="section-sub" style="margin:0 auto;">
+          Perjalanan akademis dan pengalaman organisasi yang membentuk saya.
+        </p>
+      </div>
+
+      <div class="timeline" id="timeline"></div>
+
+      <!-- Internship Target -->
+      <div style="margin-top:4rem;" class="reveal">
+        <span class="section-label"><i class="fas fa-bullseye"></i> Target Magang</span>
+        <h3 class="section-title" style="font-size:1.6rem;">
+          Looking for <span class="grad-text">Opportunities</span>
+        </h3>
+        <p class="section-sub">Saya terbuka untuk posisi magang berikut:</p>
+        <div class="targets-grid" id="targets-grid"></div>
+
+        <div style="margin-top:2rem; display:flex; gap:12px; flex-wrap:wrap;">
+          <div class="glass-card" style="padding:16px 24px; display:inline-flex; align-items:center; gap:20px; border-radius:14px;">
+            <div style="display:flex; flex-direction:column; gap:6px;">
+              <span style="font-size:0.75rem; color:var(--text-secondary); text-transform:uppercase; letter-spacing:0.1em;">Availability</span>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <span style="font-size:0.8rem; padding:4px 12px; border-radius:100px; background:rgba(34,197,94,0.1); border:1px solid rgba(34,197,94,0.3); color:#22c55e;">✓ WFO</span>
+                <span style="font-size:0.8rem; padding:4px 12px; border-radius:100px; background:rgba(34,197,94,0.1); border:1px solid rgba(34,197,94,0.3); color:#22c55e;">✓ WFH</span>
+                <span style="font-size:0.8rem; padding:4px 12px; border-radius:100px; background:rgba(34,197,94,0.1); border:1px solid rgba(34,197,94,0.3); color:#22c55e;">✓ Relokasi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  CONTACT                                               -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <section id="contact" aria-label="Contact">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label"><i class="fas fa-paper-plane"></i> Contact</span>
+        <h2 class="section-title">Let's <span class="grad-text">Connect</span></h2>
+        <p class="section-sub">
+          Tertarik berkolaborasi atau mau ngobrol soal peluang magang? Hubungi saya!
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div>
+          <div class="contact-info" id="contact-info"></div>
+        </div>
+
+        <div class="reveal-right">
+          <p style="font-size:0.85rem; color:var(--text-secondary); margin-bottom:1.5rem; text-transform:uppercase; letter-spacing:0.1em;">Find me on</p>
+          <div class="socials-grid" id="socials-grid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  FOOTER                                                -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-logo" id="footer-logo"></div>
+      <p class="footer-copy" id="footer-copy"></p>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  FLOATING SOCIAL                                       -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <div id="floating-social" aria-label="Quick social links"></div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  SCROLL TO TOP                                         -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <button id="scroll-top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  IMAGE LIGHTBOX                                        -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button id="lightbox-close" aria-label="Close preview">
+      <i class="fas fa-times"></i>
+    </button>
+    <img id="lightbox-img" src="" alt="Project preview" />
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!--  SCRIPTS                                               -->
+  <!-- ══════════════════════════════════════════════════════ -->
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/cursor.js"></script>
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmad Yoga Ferdiansyah",
+    "jobTitle": "Full Stack & Mobile Developer",
+    "email": "ahmadyogaferdiansyah@gmail.com",
+    "url": "https://yoga-ferdiansyah14.github.io",
+    "sameAs": [
+      "https://github.com/Yoga-Ferdiansyah14",
+      "https://linkedin.com/in/ahmadyogaferdiansyah"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Universitas Negeri Surabaya"
+    }
+  }
+  </script>
+
+</body>
+</html>
