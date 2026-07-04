@@ -35,12 +35,7 @@ portfolio-yoga/
 
 ## ✏️ Cara Update Konten
 
-**Semua data ada di `assets/js/config.js`** — tidak perlu ubah HTML/CSS.
 
-### Ganti Foto Profil
-1. Rename foto kamu menjadi `profile.jpg`
-2. Simpan ke `assets/img/profile.jpg`
-3. Reload browser — selesai!
 
 ### Tambah Project Baru
 Buka `config.js`, tambahkan object ke array `projects`:
@@ -96,20 +91,6 @@ Di `config.js`, tambahkan ke array `socials`:
 | 404 Page | ✅ |
 | Modular Config | ✅ |
 
----
-
-## 🚀 Deploy
-
-### GitHub Pages
-1. Push semua file ke repo `username.github.io`
-2. Enable GitHub Pages di Settings → Pages
-3. Website live di `https://username.github.io`
-
-### Netlify
-1. Drag & drop folder ke netlify.com/drop
-2. Done! Dapat custom domain gratis.
-
----
 
 ## 🛠️ Tech Stack
 
@@ -121,4 +102,4 @@ Di `config.js`, tambahkan ke array `socials`:
 
 ---
 
-Made with ❤️ by Ahmad Yoga Ferdiansyah
+Made with love by Ahmad Yoga Ferdiansyah
