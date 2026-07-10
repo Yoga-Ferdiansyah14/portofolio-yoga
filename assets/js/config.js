@@ -10,14 +10,14 @@ const CONFIG = {
   nickname: "Yoga",
   role: "Full Stack & Mobile Developer",
   tagline: "Building elegant digital experiences with Flutter & Laravel",
-  summary: "Mahasiswa D-4 Manajemen Informatika Universitas Negeri Surabaya semester 5. Passionate dalam membangun aplikasi mobile dan web yang fungsional, estetis, dan bertenaga AI. Siap berkontribusi di dunia industri melalui magang sebagai Software Engineer.",
+  summary: "Mahasiswa D-4 Manajemen Informatika Universitas Negeri Surabaya yang akan menempuh semester 5. Passionate dalam membangun aplikasi mobile dan web yang fungsional, estetis, dan bertenaga AI. Siap berkontribusi di dunia industri melalui magang sebagai Software Engineer.",
   email: "ahmadyogaferdiansyah@gmail.com",
   phone: "085604548084",
   location: "Mojokerto, Jawa Timur",
   university: "Universitas Negeri Surabaya",
   major: "D-4 Manajemen Informatika",
-  semester: "5",
-  gpa: "3.89",
+  semester: "4",
+  gpa: "3.88",
   graduationYear: "2028",
 
   // ── Profile Photo ──────────────────────────────────────────
@@ -33,30 +33,30 @@ const CONFIG = {
 
   // ── Social Links ──────────────────────────────────────────
   socials: [
-    { name: "GitHub",    icon: "fab fa-github",    url: "https://github.com/Yoga-Ferdiansyah14",              color: "#6e5494" },
-    { name: "LinkedIn",  icon: "fab fa-linkedin",  url: "https://linkedin.com/in/ahmadyogaferdiansyah",       color: "#0077b5" },
-    { name: "Instagram", icon: "fab fa-instagram", url: "https://instagram.com/yogaa_ferdiansyah",            color: "#e1306c" },
-    { name: "YouTube",   icon: "fab fa-youtube",   url: "https://youtube.com/@yogaferdiansyahh",              color: "#ff0000" },
-    { name: "TikTok",    icon: "fab fa-tiktok",    url: "https://tiktok.com/@yogaa_ferdiansyah",              color: "#69c9d0" },
-    { name: "Email",     icon: "fas fa-envelope",  url: "mailto:ahmadyogaferdiansyah@gmail.com",              color: "#ea4335" },
+    { name: "GitHub", icon: "fab fa-github", url: "https://github.com/Yoga-Ferdiansyah14", color: "#6e5494" },
+    { name: "LinkedIn", icon: "fab fa-linkedin", url: "https://linkedin.com/in/ahmadyogaferdiansyah", color: "#0077b5" },
+    { name: "Instagram", icon: "fab fa-instagram", url: "https://instagram.com/yogaa_ferdiansyah", color: "#e1306c" },
+    { name: "YouTube", icon: "fab fa-youtube", url: "https://youtube.com/@yogaferdiansyahh", color: "#ff0000" },
+    { name: "TikTok", icon: "fab fa-tiktok", url: "https://tiktok.com/@yogaa_ferdiansyah", color: "#69c9d0" },
+    { name: "Email", icon: "fas fa-envelope", url: "mailto:ahmadyogaferdiansyah@gmail.com", color: "#ea4335" },
   ],
 
   // ── Navigation ────────────────────────────────────────────
   navLinks: [
-    { label: "Home",       href: "#home"       },
-    { label: "About",      href: "#about"      },
-    { label: "Skills",     href: "#skills"     },
-    { label: "Projects",   href: "#projects"   },
+    { label: "Home", href: "#home" },
+    { label: "About", href: "#about" },
+    { label: "Skills", href: "#skills" },
+    { label: "Projects", href: "#projects" },
     { label: "Experience", href: "#experience" },
-    { label: "Contact",    href: "#contact"    },
+    { label: "Contact", href: "#contact" },
   ],
 
   // ── Stats (About Section) ─────────────────────────────────
   stats: [
-    { value: "3.89", label: "IPK", suffix: "" },
-    { value: "5",    label: "Semester", suffix: "" },
-    { value: "3",    label: "Projects", suffix: "+" },
-    { value: "10",   label: "Tech Stack", suffix: "+" },
+    { value: "3.88", label: "IPK", suffix: "" },
+    { value: "4", label: "Semester", suffix: "" },
+    { value: "3", label: "Projects", suffix: "+" },
+    { value: "10", label: "Tech Stack", suffix: "+" },
   ],
 
   // ── Skills ────────────────────────────────────────────────
